@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: "Playpen Sans Thai", cursive;
+}
+
+.post-box {
+  border: 1px solid #ddd;
+  width: 500px;
+  margin: 100px auto;
+  border-radius: 8px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+}
+.top {
+  /* border : 1px solid silver; */
+  /* flex-grow: 1; */
+  flex-basis: 60%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.top input {
+  flex-grow: 1;
+  border: 1px solid #ddd;
+  font-size: 24px;
+  border-radius: 8px;
+}
+
+.top img {
+  height:  50px;
+  opacity: 0.7;
+}
+
+.bottom {
+ /* background-color: cyan; */
+  /* flex-grow: 1; */
+  flex-basis: 40%;
+  display: flex;
+} 
+
+.bottom > * {
+  /* border: 1px dashed pink; */
+  /* flex-grow: 1; */
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 4px;
+  padding-top: 4px;
+  cursor: pointer;
+  color: deeppink;
+}
+
+.bottom > * > span {
+  color: #555;
+}
+
+
